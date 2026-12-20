@@ -1,4 +1,7 @@
-document.documentElement.classList.add('js');
+/* abertura: some depois de desenhar a logo */
+if (document.documentElement.classList.contains('intro-on')){
+  setTimeout(()=>{ document.documentElement.classList.remove('intro-on'); try{sessionStorage.setItem('japa-intro','1')}catch(e){} }, 3300);
+}
 
 /* Aberto agora? (horário de Brasília) */
 const HORAS = {0:[9,22],1:[14,22],2:[9,22],3:[9,22],4:[9,23],5:[9,24],6:[9,24]};
@@ -11,7 +14,7 @@ const DIAS = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
   const fmt = x => x===24 ? 'meia-noite' : x+'h';
   if (h>=a && h<f){
     const falta = f-h;
-    el.textContent = falta<1 ? `Aberto agora · fecha em ${Math.round(falta*60)} min` : `Aberto agora · até ${fmt(f)}`;
+    el.textContent = falta<1 ? `Aberto agora · fecha em ${Math.round(falta*60)} min` : `Aberto agora · hoje até ${fmt(f)}`;
     dot.classList.add('on');
   } else {
     let nd = h<a ? d : (d+1)%7;

@@ -4,204 +4,218 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Japa Bebidas & Tabacaria · Santa Bárbara d'Oeste</title>
-<meta name="description" content="Distribuidora de bebidas e tabacaria no Residencial Terra Azul, Santa Bárbara d'Oeste. Cerveja gelada, destilados, gelo, carvão e narguile, com entrega. Aberto até meia-noite na sexta e no sábado.">
+<meta name="description" content="Distribuidora de bebidas e tabacaria no Residencial Terra Azul, em Santa Bárbara d'Oeste. Cerveja gelada, destilados, gelo, carvão, narguile e essências, com entrega.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#121110">
+<meta name="theme-color" content="#0f0f0f">
 <meta property="og:title" content="Japa Bebidas & Tabacaria">
-<meta property="og:description" content="Gelada no ponto, preço de atacado e entrega no Terra Azul, em Santa Bárbara d'Oeste.">
+<meta property="og:description" content="Bebida gelada, tabacaria e entrega no Terra Azul, em Santa Bárbara d'Oeste.">
 <meta property="og:image" content="media/loja10.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,800;1,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,700;0,800;1,900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');try{if(!sessionStorage.getItem('japa-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!navigator.webdriver)document.documentElement.classList.add('intro-on');}catch(e){}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"LiquorStore","name":"Japa Bebidas & Tabacaria","telephone":"+55-19-99303-5097","address":{"@type":"PostalAddress","streetAddress":"R. Renato Novaes Bortolucci, 315 - Residencial Terra Azul","addressLocality":"Santa Bárbara d'Oeste","addressRegion":"SP","postalCode":"13453-460","addressCountry":"BR"},"geo":{"@type":"GeoCoordinates","latitude":-22.7362543,"longitude":-47.3972401},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.5","reviewCount":"165"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"14:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Sunday"],"opens":"09:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"09:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"09:00","closes":"23:59"}]}
 </script>
 </head>
 <body>
-<main id="topo">
+
+<div class="intro" id="intro" aria-hidden="true">
+  <svg viewBox="0 0 600 200" class="intro-logo">
+    <text x="300" y="150" text-anchor="middle">Japa</text>
+  </svg>
+  <p class="intro-sub">Bebidas &amp; Tabacaria</p>
+</div>
 
 <header class="bar">
-  <a class="brand" href="#topo" aria-label="Japa, início">Japa</a>
-  <nav class="links" aria-label="Seções">
-    <a href="#gelada">Produtos</a>
-    <a href="#role">Monte o rolê</a>
-    <a href="#avaliacoes">Avaliações</a>
-    <a href="#visite">Endereço</a>
-  </nav>
-  <a class="btn btn-sm" href="https://wa.me/5519993035097?text=Oi%2C%20Japa!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir agora</a>
+  <div class="wrap bar-in">
+    <a class="brand" href="#topo" aria-label="Japa, início">Japa</a>
+    <nav class="links" aria-label="Seções">
+      <a href="#produtos">Bebidas</a>
+      <a href="#tabacaria">Tabacaria</a>
+      <a href="#role">Monte o pedido</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#visite">Endereço</a>
+    </nav>
+    <a class="btn btn-sm" href="https://wa.me/5519993035097?text=Oi%2C%20Japa!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir agora</a>
+  </div>
 </header>
 
-<!-- HERO: a etiqueta de preço -->
+<main id="topo">
+
 <section class="hero">
-  <img class="hero-bg" src="media/loja10.webp" alt="Interior da Japa Bebidas com prateleiras de destilados e balcão" width="1080" height="1440">
-  <div class="tag hero-tag">
-    <h1 class="mega"><span>Japa</span> <span>Bebidas</span></h1>
-    <p class="lead">Distribuidora e tabacaria no Terra Azul, em Santa Bárbara d'Oeste. Cerveja trincando, destilados, gelo, carvão e narguile, com entrega.</p>
-    <div class="price">
-      <span class="price-label">Preço de<br>atacado</span>
-      <span class="price-big">no varejo</span>
-    </div>
-    <div class="actions">
-      <a class="btn" href="https://wa.me/5519993035097?text=Oi%2C%20Japa!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
-      <a class="btn btn-ghost" href="#visite">Como chegar</a>
-    </div>
-    <p class="tag-top"><span class="dot" id="status-dot"></span><span id="status">Seg a dom, até meia-noite na sexta e no sábado</span></p>
-    <p class="tag-foot">R. Renato Novaes Bortolucci, 315 · 4,5 de 5 no Google (165 avaliações)</p>
-  </div>
-</section>
-
-<!-- GELADA: foto + cupons -->
-<section class="gelada" id="gelada">
-  <img class="gelada-bg" src="media/loja1.webp" alt="Geladeiras da Japa cheias de cerveja em lata e long neck" width="1080" height="1440" loading="lazy">
-  <div class="gelada-text rv">
-    <h2>Gelada no ponto</h2>
-    <p>Geladeira cheia o dia inteiro, do fardo de latinha ao long neck. Chegou, pegou, tá gelada.</p>
-    <p>E não é só cerveja: tem destilado, refri, água, gelo, carvão, carne pro churrasco e tabacaria do lado.</p>
-  </div>
-  <div class="slips" aria-label="O que tem na loja">
-    <article class="slip rv" style="--h:40svh">
-      <h3>Cervejas</h3><p class="cut">- - - - - - - - - - - -</p>
-      <ul><li>Latão e latinha</li><li>Long neck</li><li>Garrafa 600 ml</li><li>Litrão retornável</li><li>Fardos fechados</li></ul>
-    </article>
-    <article class="slip rv tilt-l" style="--h:34svh">
-      <h3>Destilados</h3><p class="cut">- - - - - - - - - - - -</p>
-      <ul><li>Whisky e bourbon</li><li>Vodka e gin</li><li>Cachaça</li><li>Licores</li><li>Energéticos</li></ul>
-    </article>
-    <article class="slip rv" style="--h:44svh">
-      <h3>Refri e água</h3><p class="cut">- - - - - - - - - - - -</p>
-      <ul><li>Refrigerante 2 L</li><li>Lata e mini</li><li>Água com e sem gás</li><li>Sucos e isotônicos</li><li>Galão</li></ul>
-    </article>
-    <article class="slip rv tilt-r" style="--h:30svh">
-      <h3>Pro churrasco</h3><p class="cut">- - - - - - - - - - - -</p>
-      <ul><li>Gelo em saco</li><li>Carvão</li><li>Carnes</li><li>Pão de alho</li></ul>
-    </article>
-    <article class="slip rv" style="--h:38svh">
-      <h3>Tabacaria</h3><p class="cut">- - - - - - - - - - - -</p>
-      <ul><li>Narguile e peças</li><li>Essências</li><li>Carvão de narguile</li><li>Sedas e isqueiros</li><li>Cigarros</li></ul>
-    </article>
-    <article class="slip rv tilt-l" style="--h:28svh">
-      <h3>Conveniência</h3><p class="cut">- - - - - - - - - - - -</p>
-      <ul><li>Salgadinhos</li><li>Doces e chocolates</li><li>Mercearia</li></ul>
-    </article>
-  </div>
-</section>
-
-<!-- MONTE O ROLÊ: a parte viva -->
-<section class="role" id="role">
-  <div class="role-col">
-    <h2 class="giant rv" aria-label="Monte o rolê">Rolê</h2>
-    <p class="role-intro rv">Diga quantas pessoas vêm e que tipo de rolê é. A Japa faz a conta e você manda o pedido pronto no WhatsApp.</p>
-    <form class="role-form rv" id="role-form" onsubmit="return false">
-      <fieldset>
-        <legend>Que rolê é?</legend>
-        <div class="chips">
-          <label><input type="radio" name="tipo" value="churrasco" checked><span>Churrasco</span></label>
-          <label><input type="radio" name="tipo" value="resenha"><span>Resenha em casa</span></label>
-          <label><input type="radio" name="tipo" value="jogo"><span>Dia de jogo</span></label>
-          <label><input type="radio" name="tipo" value="narguile"><span>Narguile</span></label>
-        </div>
-      </fieldset>
-      <div class="steppers">
-        <div class="stepper">
-          <label for="pessoas">Pessoas</label>
-          <div class="step-ctrl">
-            <button type="button" data-step="-1" data-for="pessoas" aria-label="Menos pessoas">−</button>
-            <input id="pessoas" type="number" min="2" max="80" value="10" inputmode="numeric">
-            <button type="button" data-step="1" data-for="pessoas" aria-label="Mais pessoas">+</button>
-          </div>
-        </div>
-        <div class="stepper">
-          <label for="horas">Horas de rolê</label>
-          <div class="step-ctrl">
-            <button type="button" data-step="-1" data-for="horas" aria-label="Menos horas">−</button>
-            <input id="horas" type="number" min="1" max="12" value="5" inputmode="numeric">
-            <button type="button" data-step="1" data-for="horas" aria-label="Mais horas">+</button>
-          </div>
-        </div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1><span>Japa Bebidas</span> <span>&amp; Tabacaria</span></h1>
+      <p class="lead">Distribuidora no Terra Azul, em Santa Bárbara d'Oeste. Cerveja gelada, destilados, gelo, carvão e tabacaria completa, com entrega.</p>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/5519993035097?text=Oi%2C%20Japa!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+        <a class="btn btn-line" href="#visite">Como chegar</a>
       </div>
-    </form>
+      <p class="status"><span class="dot" id="status-dot"></span><span id="status">Aberto todos os dias</span></p>
+    </div>
+    <figure class="hero-media">
+      <img src="media/loja10.webp" alt="Interior da Japa Bebidas com prateleiras de destilados e balcão" width="1080" height="1440" fetchpriority="high">
+    </figure>
   </div>
-
-  <div class="cupom rv" aria-live="polite">
-    <p class="cupom-head">Japa Bebidas<br>Pedido do rolê</p>
-    <p class="cut">- - - - - - - - - - - - - - - - - -</p>
-    <ul id="cupom-list">
-      <li><span>Cerveja (latão)</span><b>60 un.</b></li>
-      <li><span>Refri 2 L</span><b>3 un.</b></li>
-      <li><span>Gelo 5 kg</span><b>3 sacos</b></li>
-      <li><span>Carvão 5 kg</span><b>2 sacos</b></li>
-    </ul>
-    <p class="cut">- - - - - - - - - - - - - - - - - -</p>
-    <p class="cupom-note" id="cupom-note">Conta média para 10 pessoas em 5 horas. Ajuste na conversa.</p>
-    <a class="btn btn-block" id="cupom-btn" href="https://wa.me/5519993035097" target="_blank" rel="noopener">Mandar pedido no WhatsApp</a>
+  <div class="wrap">
+    <dl class="facts">
+      <div><dt>4,5 de 5</dt><dd>165 avaliações no Google</dd></div>
+      <div><dt>Entrega</dt><dd>Pedido pelo WhatsApp</dd></div>
+      <div><dt>Até 0h</dt><dd>Sexta e sábado</dd></div>
+      <div><dt>Atacado</dt><dd>Preço de atacado no varejo</dd></div>
+    </dl>
   </div>
 </section>
 
-<!-- A LOJA: tira de fotos -->
+<section class="produtos" id="produtos">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Tudo pro seu rolê</h2>
+      <p>Geladeira cheia o dia inteiro, do fardo de latinha ao whisky. Se precisa gelar, acender ou abastecer, tem na Japa.</p>
+    </div>
+    <div class="cat-grid">
+      <article class="cat rv"><div class="cat-img"><img src="media/loja1.webp" alt="Geladeiras com cerveja em lata e long neck" width="1080" height="1440" loading="lazy"></div><div class="cat-body"><h3>Cervejas</h3><p>Latão, latinha, long neck, 600 ml, litrão retornável e fardos fechados.</p></div></article>
+      <article class="cat rv"><div class="cat-img"><img src="media/loja9.webp" alt="Vitrine refrigerada com whiskies e licores" width="1080" height="1440" loading="lazy"></div><div class="cat-body"><h3>Destilados</h3><p>Whisky, bourbon, vodka, gin, cachaça, licores e energéticos.</p></div></article>
+      <article class="cat rv"><div class="cat-img"><img src="media/loja3.webp" alt="Geladeira de refrigerantes de dois litros" width="1080" height="1440" loading="lazy"></div><div class="cat-body"><h3>Refri e água</h3><p>Refrigerante 2 L, lata, água com e sem gás, sucos e isotônicos.</p></div></article>
+      <article class="cat rv"><div class="cat-img"><img src="media/loja4.webp" alt="Corredor com fardos de água e bebidas ice" width="1080" height="1440" loading="lazy"></div><div class="cat-body"><h3>Churrasco</h3><p>Gelo em saco, carvão, carnes e o que mais faltar pra grelha.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="tabacaria" id="tabacaria">
+  <div class="wrap tab-grid">
+    <figure class="tab-media rv">
+      <img src="media/narguile.webp" alt="Mangueiras e piteiras de narguile enfileiradas" width="1400" height="933" loading="lazy">
+    </figure>
+    <div class="tab-text">
+      <h2 class="rv">Tabacaria Japa</h2>
+      <p class="lead rv">Uma loja só pra quem curte uma sessão. Narguile completo, peças de reposição, essências e carvão, com atendimento de quem entende.</p>
+      <ul class="tab-list rv">
+        <li><b>Narguiles</b><span>Modelos completos e kits</span></li>
+        <li><b>Peças</b><span>Mangueira, vaso, rosh, prato e piteira</span></li>
+        <li><b>Essências</b><span>Sabores variados, nacionais e importadas</span></li>
+        <li><b>Carvão</b><span>Carvão de coco para narguile</span></li>
+        <li><b>Acessórios</b><span>Sedas, isqueiros, pinças e papel alumínio</span></li>
+      </ul>
+      <div class="tab-info rv">
+        <p>Av. Pastor Jesus Nascimento do Santo, 65 · ao lado da distribuidora</p>
+        <a class="btn" href="https://wa.me/5519992142312?text=Oi%2C%20Tabacaria%20Japa!" target="_blank" rel="noopener">WhatsApp da tabacaria</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="role" id="role">
+  <div class="wrap role-grid">
+    <div class="role-text">
+      <h2 class="rv">Monte o pedido</h2>
+      <p class="lead rv">Diga o tipo de encontro, quantas pessoas e por quanto tempo. A gente faz a conta e você manda tudo pronto no WhatsApp.</p>
+      <form class="role-form rv" id="role-form" onsubmit="return false">
+        <fieldset>
+          <legend>Tipo de encontro</legend>
+          <div class="chips">
+            <label><input type="radio" name="tipo" value="churrasco" checked><span>Churrasco</span></label>
+            <label><input type="radio" name="tipo" value="resenha"><span>Resenha</span></label>
+            <label><input type="radio" name="tipo" value="jogo"><span>Dia de jogo</span></label>
+            <label><input type="radio" name="tipo" value="narguile"><span>Narguile</span></label>
+          </div>
+        </fieldset>
+        <div class="steppers">
+          <div class="stepper">
+            <label for="pessoas">Pessoas</label>
+            <div class="step-ctrl">
+              <button type="button" data-step="-1" data-for="pessoas" aria-label="Menos pessoas">−</button>
+              <input id="pessoas" type="number" min="2" max="80" value="10" inputmode="numeric">
+              <button type="button" data-step="1" data-for="pessoas" aria-label="Mais pessoas">+</button>
+            </div>
+          </div>
+          <div class="stepper">
+            <label for="horas">Horas</label>
+            <div class="step-ctrl">
+              <button type="button" data-step="-1" data-for="horas" aria-label="Menos horas">−</button>
+              <input id="horas" type="number" min="1" max="12" value="5" inputmode="numeric">
+              <button type="button" data-step="1" data-for="horas" aria-label="Mais horas">+</button>
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+    <div class="resumo rv" aria-live="polite">
+      <h3>Sugestão de pedido</h3>
+      <ul id="cupom-list"></ul>
+      <p class="resumo-note" id="cupom-note">Conta média. Ajuste na conversa.</p>
+      <a class="btn btn-block" id="cupom-btn" href="https://wa.me/5519993035097" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
 <section class="loja" id="loja">
-  <div class="loja-head rv">
-    <h2>Por dentro da loja</h2>
-    <p>Corredor de destilado, geladeira de whisky, refri, chocolate no caixa. Tem de tudo um pouco, e tudo à vista.</p>
-  </div>
-  <div class="strip">
-    <figure class="rv"><img src="media/loja7.webp" alt="Corredor de destilados com etiquetas amarelas de preço" width="1080" height="1440" loading="lazy"><figcaption>Corredor dos destilados</figcaption></figure>
-    <figure class="rv"><img src="media/loja9.webp" alt="Geladeira de vidro com whiskies e licores iluminados" width="1080" height="1440" loading="lazy"><figcaption>Whisky na vitrine</figcaption></figure>
-    <figure class="rv"><img src="media/loja3.webp" alt="Geladeira de refrigerantes de dois litros" width="1080" height="1440" loading="lazy"><figcaption>Refri gelado</figcaption></figure>
-    <figure class="rv"><img src="media/loja2.webp" alt="Três garrafas de Jim Beam: honey, fire e bourbon" width="1080" height="1440" loading="lazy"><figcaption>Bourbon de três jeitos</figcaption></figure>
-    <figure class="rv"><img src="media/loja8.webp" alt="Prateleira de chocolates e doces" width="1080" height="1440" loading="lazy"><figcaption>Doce pro caixa</figcaption></figure>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Por dentro da loja</h2>
+      <p>Corredores organizados, preço na etiqueta e tudo à vista. Entra, escolhe e leva gelado.</p>
+    </div>
+    <div class="gal">
+      <figure class="rv"><img src="media/loja7.webp" alt="Corredor de destilados com etiquetas de preço" width="1080" height="1440" loading="lazy"></figure>
+      <figure class="rv"><img src="media/loja2.webp" alt="Garrafas de Jim Beam honey, fire e bourbon" width="1080" height="1440" loading="lazy"></figure>
+      <figure class="rv"><img src="media/loja5.webp" alt="Prateleiras de refrigerantes e águas" width="1080" height="1440" loading="lazy"></figure>
+      <figure class="rv"><img src="media/loja8.webp" alt="Prateleira de chocolates e doces" width="1080" height="1440" loading="lazy"></figure>
+    </div>
   </div>
 </section>
 
-<!-- AVALIAÇÕES: o cartaz -->
 <section class="prova" id="avaliacoes">
-  <div class="tag prova-card rv">
-    <h2>Quem compra, volta</h2>
-    <p class="nota"><span class="estrelas" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg></span> 4,5 no Google · 165 avaliações</p>
-    <img src="media/loja5.webp" alt="Prateleiras de refrigerantes e águas" width="1080" height="1440" loading="lazy">
-    <blockquote><p>“Ambiente top demais, organizado, com produtos de qualidade e procedência. Já sou cliente há vários anos.”</p><cite>Jeferson Bento</cite></blockquote>
-    <blockquote><p>“De tudo um pouco. Lugar mais completo de bebidas da região, ainda conta com espetinho e tabacaria.”</p><cite>Dinei Arruda, Local Guide</cite></blockquote>
-    <blockquote><p>“Uma boa variedade de bebidas, a loja é bem localizada e tem um ótimo preço.”</p><cite>Cliente no Google</cite></blockquote>
-    <a class="btn btn-ghost" href="https://www.google.com/maps/place/Japa+Bebidas/@-22.7362543,-47.3972401,17z/data=!4m8!3m7!1s0x94c89d40614a66e1:0x4f999fa5e7e92c7!8m2!3d-22.7362543!4d-47.3972401!9m1!1b1" target="_blank" rel="noopener">Ver todas no Google</a>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Avaliações no Google</h2>
+      <p class="nota"><span class="estrelas" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg></span>4,5 de 5, com 165 avaliações</p>
+    </div>
+    <div class="quotes">
+      <blockquote class="rv"><p>“Ambiente top demais, organizado, com produtos de qualidade e procedência. Já sou cliente há vários anos e recomendo.”</p><cite>Jeferson Bento</cite></blockquote>
+      <blockquote class="rv"><p>“De tudo um pouco. Lugar mais completo de bebidas da região, ainda conta com espetinho e tabacaria.”</p><cite>Dinei Arruda · Local Guide</cite></blockquote>
+      <blockquote class="rv"><p>“Uma boa variedade de bebidas, a loja é bem localizada e tem um ótimo preço.”</p><cite>Cliente no Google</cite></blockquote>
+    </div>
+    <a class="btn btn-line" href="https://www.google.com/maps/place/Japa+Bebidas/@-22.7362543,-47.3972401,17z/data=!4m8!3m7!1s0x94c89d40614a66e1:0x4f999fa5e7e92c7!8m2!3d-22.7362543!4d-47.3972401!9m1!1b1" target="_blank" rel="noopener">Ver todas no Google</a>
   </div>
 </section>
 
-<!-- VISITE: cartão sobre a foto -->
 <section class="visite" id="visite">
-  <img class="visite-bg" src="media/loja4.webp" alt="Corredor com fardos de água, sucos e bebidas" width="1080" height="1440" loading="lazy">
-  <div class="tag visit-card rv">
-    <h2>Passa aqui</h2>
-    <p class="addr">R. Renato Novaes Bortolucci, 315<br>Residencial Terra Azul · Santa Bárbara d'Oeste</p>
-    <table class="horas" aria-label="Horário de funcionamento">
-      <tr data-d="1"><th>Segunda</th><td>14h às 22h</td></tr>
-      <tr data-d="2,3"><th>Terça e quarta</th><td>9h às 22h</td></tr>
-      <tr data-d="4"><th>Quinta</th><td>9h às 23h</td></tr>
-      <tr data-d="5,6"><th>Sexta e sábado</th><td>9h à 0h</td></tr>
-      <tr data-d="0"><th>Domingo</th><td>9h às 22h</td></tr>
-    </table>
-    <p class="fones"><a href="https://wa.me/5519993035097" target="_blank" rel="noopener">Bebidas (19) 99303-5097</a><a href="https://wa.me/5519992142312" target="_blank" rel="noopener">Tabacaria (19) 99214-2312</a></p>
-    <a class="btn btn-block" href="https://www.google.com/maps/dir/?api=1&destination=-22.7362543,-47.3972401" target="_blank" rel="noopener">Traçar rota</a>
+  <div class="wrap visit-grid">
+    <div class="visit-info">
+      <h2 class="rv">Endereço e horários</h2>
+      <p class="addr rv">R. Renato Novaes Bortolucci, 315<br>Residencial Terra Azul · Santa Bárbara d'Oeste, SP</p>
+      <table class="horas rv" aria-label="Horário de funcionamento da distribuidora">
+        <tr data-d="1"><th>Segunda</th><td>14h às 22h</td></tr>
+        <tr data-d="2,3"><th>Terça e quarta</th><td>9h às 22h</td></tr>
+        <tr data-d="4"><th>Quinta</th><td>9h às 23h</td></tr>
+        <tr data-d="5,6"><th>Sexta e sábado</th><td>9h à 0h</td></tr>
+        <tr data-d="0"><th>Domingo</th><td>9h às 22h</td></tr>
+      </table>
+      <div class="fones rv">
+        <a href="https://wa.me/5519993035097" target="_blank" rel="noopener"><span>Bebidas</span>(19) 99303-5097</a>
+        <a href="https://wa.me/5519992142312" target="_blank" rel="noopener"><span>Tabacaria</span>(19) 99214-2312</a>
+      </div>
+      <a class="btn rv" href="https://www.google.com/maps/dir/?api=1&destination=-22.7362543,-47.3972401" target="_blank" rel="noopener">Traçar rota</a>
+    </div>
+    <div class="map rv">
+      <iframe title="Mapa da Japa Bebidas" src="https://maps.google.com/maps?q=-22.7362543,-47.3972401&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
   </div>
 </section>
 
 </main>
 
-<!-- RODAPÉ: o verso da etiqueta (cortina) -->
 <footer class="foot">
-  <div class="foot-card">
-    <div class="foot-msg">
-      <p class="sign">Até a próxima gelada.</p>
-      <p>Pede pelo WhatsApp que a gente leva. Ou passa no Terra Azul e escolhe na geladeira.</p>
-      <p class="mais18">Venda de bebida alcoólica e tabaco proibida para menores de 18 anos. Beba com moderação.</p>
+  <div class="wrap">
+    <p class="foot-name">Japa</p>
+    <div class="foot-grid">
+      <p>Japa Bebidas &amp; Tabacaria<br>R. Renato Novaes Bortolucci, 315<br>Terra Azul · Santa Bárbara d'Oeste</p>
+      <p><a href="https://wa.me/5519993035097" target="_blank" rel="noopener">WhatsApp bebidas</a><br><a href="https://wa.me/5519992142312" target="_blank" rel="noopener">WhatsApp tabacaria</a><br><a href="https://www.instagram.com/japa.bebidas.tabacaria/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/BebidasJapa" target="_blank" rel="noopener">Facebook</a></p>
+      <p>Venda de bebida alcoólica e tabaco proibida para menores de 18 anos. Beba com moderação.</p>
     </div>
-    <div class="foot-addr">
-      <img class="stamp" src="media/loja6.webp" alt="Adega com destilados sob a escada" width="1080" height="1920" loading="lazy">
-      <a href="https://wa.me/5519993035097" target="_blank" rel="noopener">WhatsApp bebidas · (19) 99303-5097</a>
-      <a href="https://wa.me/5519992142312" target="_blank" rel="noopener">WhatsApp tabacaria · (19) 99214-2312</a>
-      <a href="https://www.instagram.com/japa.bebidas.tabacaria/" target="_blank" rel="noopener">Instagram · @japa.bebidas.tabacaria</a>
-      <a href="https://www.facebook.com/BebidasJapa" target="_blank" rel="noopener">Facebook · Japa Bebidas</a>
-    </div>
-    <p class="imprint">© 2026 Japa Bebidas & Tabacaria · <a href="https://www.hgsdev.com.br" target="_blank" rel="noopener">Site por HGS Dev</a></p>
+    <p class="imprint">© 2026 Japa Bebidas &amp; Tabacaria · <a href="https://www.hgsdev.com.br" target="_blank" rel="noopener">Site por HGS Dev</a> · Foto do narguile: David Dennis, CC BY-SA 2.0, via Wikimedia Commons</p>
   </div>
 </footer>
 

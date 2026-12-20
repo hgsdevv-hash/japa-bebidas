@@ -3,7 +3,7 @@
 Prévia do site da Japa Bebidas & Tabacaria, no Residencial Terra Azul, em Santa Bárbara d'Oeste (SP). Fica com `noindex` até ser aprovado.
 
 - No ar: https://hgsdevv-hash.github.io/japa-bebidas/
-- Feito com a skill design-taste-frontend, direção "a página é o objeto" (seed 888675630). O objeto é a etiqueta amarela de preço das gôndolas. Fonte Archivo, cores da loja.
+- Versão 2 (20/12): visual escuro e sóbrio, abertura com a logo se desenhando, seção da Tabacaria. Foto do narguile: Wikimedia Commons (CC BY-SA 2.0, crédito no rodapé).
 - Parte viva: "Monte o rolê" calcula cerveja, gelo e carvão por pessoas e horas e manda o pedido no WhatsApp. O selo "Aberto agora" usa o horário de Brasília.
 - Fotos: Google Maps (fotos públicas da loja). Instagram é restrito por idade.
 
