@@ -235,7 +235,7 @@ cite{font-style:normal;font-weight:700;font-size:var(--s-small);color:var(--bran
   .bar .btn-sm{padding:0 14px}
 }
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
+  :not(.intro):not(.intro *){animation:none!important;transition:none!important}
   .js .rv{opacity:1;translate:none}
   html{scroll-behavior:auto}
 }
