@@ -12,3 +12,4 @@ Prévia do site da Japa Bebidas & Tabacaria, no Residencial Terra Azul, em Santa
 - Lista de produtos e as contas do "Monte o rolê".
 - Horário da tabacaria (o Google mostra que fecha às 19h).
 - Autorização das fotos e das avaliações citadas.
+- Versão 3 (20/12): logo oficial (vetorizada da foto de perfil do Facebook) em media/logo.svg; abertura desenha a logo, acende o sol vermelho e mostra o slogan da capa. Cores da marca: preto, branco e vermelho.

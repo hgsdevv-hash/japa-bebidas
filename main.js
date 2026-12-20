@@ -1,6 +1,6 @@
 /* abertura: some depois de desenhar a logo */
 if (document.documentElement.classList.contains('intro-on')){
-  setTimeout(()=>{ document.documentElement.classList.remove('intro-on'); try{sessionStorage.setItem('japa-intro','1')}catch(e){} }, 3300);
+  setTimeout(()=>{ document.documentElement.classList.remove('intro-on'); try{sessionStorage.setItem('japa-intro','1')}catch(e){} }, 4300);
 }
 
 /* Aberto agora? (horário de Brasília) */
