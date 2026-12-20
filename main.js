@@ -1,6 +1,6 @@
 /* abertura: some depois de desenhar a logo */
 if (document.documentElement.classList.contains('intro-on')){
-  setTimeout(()=>{ document.documentElement.classList.remove('intro-on');  }, 4300);
+  setTimeout(()=>{ document.documentElement.classList.remove('intro-on');  }, 2100);
 }
 
 /* Aberto agora? (horário de Brasília) */

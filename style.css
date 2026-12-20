@@ -33,15 +33,16 @@ section{padding-block:clamp(96px,11vw,160px)}
 
 /* abertura */
 .intro{display:none}
-.intro-on .intro{position:fixed;inset:0;z-index:100;background:var(--ground);display:flex;flex-direction:column;align-items:center;justify-content:center;animation:introOut .7s var(--ease) 3.6s forwards}
+.intro-on .intro{position:fixed;inset:0;z-index:100;background:var(--ground);display:flex;flex-direction:column;align-items:center;justify-content:center;animation:introOut .4s var(--ease) 1.65s forwards}
 .intro-on body{overflow:hidden}
 .intro-logo{width:min(760px,86vw);height:auto;overflow:visible}
-.i-line{fill:none;stroke:#fff;stroke-width:1.4;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s cubic-bezier(.6,0,.3,1) .2s forwards}
-.i-fill{fill:#fff;opacity:0;animation:show .5s ease 1.6s forwards}
-.i-sun{fill:#e30613;transform-box:fill-box;transform-origin:center;transform:scale(0);animation:sun .7s cubic-bezier(.3,1.5,.5,1) 1.9s forwards,glow 1.2s ease 2.3s}
-.intro-tag{display:flex;align-items:center;gap:16px;width:min(760px,86vw);margin-top:28px;opacity:0;animation:show .5s ease 2.4s forwards}
-.intro-tag p{font-weight:700;letter-spacing:.04em;font-size:clamp(.8125rem,.6rem + .9vw,1.25rem);white-space:nowrap;text-transform:uppercase}
-.i-rule{flex:1;height:2px;background:#fff;transform:scaleX(0);animation:rule .6s var(--ease) 2.5s forwards}
+.i-line{fill:none;stroke:#fff;stroke-width:1.4;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .75s cubic-bezier(.6,0,.3,1) .05s forwards}
+.i-fill{fill:#fff;opacity:0;animation:show .25s ease .7s forwards}
+.i-sun{fill:#e30613;transform-box:fill-box;transform-origin:center;transform:scale(0);animation:sun .4s cubic-bezier(.3,1.5,.5,1) .8s forwards,glow .6s ease 1.05s}
+.intro-tag{display:flex;align-items:center;gap:16px;width:min(760px,86vw);margin-top:24px;opacity:0;animation:show .3s ease 1s forwards}
+.intro-tag p{font-weight:700;letter-spacing:.04em;font-size:clamp(.75rem,.6rem + .9vw,1.25rem);white-space:nowrap;text-transform:uppercase}
+@media (max-width:640px){.intro-tag{flex-wrap:wrap;justify-content:center;gap:10px}.intro-tag p{white-space:normal;text-align:center;order:-1;width:100%}.i-rule{flex:0 0 40%}}
+.i-rule{flex:1;height:2px;background:#fff;transform:scaleX(0);animation:rule .35s var(--ease) 1.05s forwards}
 .i-rule:first-child{transform-origin:right}.i-rule:last-child{transform-origin:left}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes show{to{opacity:1}}
